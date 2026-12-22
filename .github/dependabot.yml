@@ -8,6 +8,7 @@ updates:
     groups:
       # Batch routine minor/patch bumps into one PR to cut noise.
       minor-and-patch:
+        applies-to: version-updates
         update-types:
           - minor
           - patch
