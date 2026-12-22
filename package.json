@@ -1,5 +1,6 @@
 {
   "name": "framio",
+  "packageManager": "npm@10.9.4",
   "version": "0.2.0",
   "private": true,
   "description": "Your personal museum — open-access art for every screen.",
